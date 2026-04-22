@@ -27,8 +27,7 @@ build/
 data/
 models/
 
-# uv
-uv.lock
+# uv (lockfile은 커밋)
 
 # Claude Code / OMC 로컬 상태
 .omc/
