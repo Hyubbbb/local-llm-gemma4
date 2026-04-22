@@ -14,8 +14,8 @@ tags: [docker, openwebui, chat]
 
 ## TODO
 
-- [ ] `docker/open-webui.compose.yaml` 작성
-- [ ] `scripts/start_webui.sh` 작성 (compose up -d + 포트 안내)
+- [x] `docker/open-webui.compose.yaml` 작성 (docker compose config 검증 통과)
+- [x] `scripts/start_webui.sh` 작성 (compose up -d + 포트 안내)
 - [ ] Docker Desktop이 실행 중인지 확인
 - [ ] `docker compose up` 성공
 - [ ] 브라우저에서 `http://localhost:3000` 접속 → 초기 계정 생성

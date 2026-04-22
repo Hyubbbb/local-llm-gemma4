@@ -14,13 +14,14 @@ Python에서 Gemma 4를 일관된 인터페이스로 호출할 수 있는 얇은
 
 ## TODO
 
-- [ ] `uv init`로 프로젝트 초기화, `pyproject.toml` 구성
-- [ ] 의존성 추가: `ollama`, `python-dotenv`, `rich`
-- [ ] `.env.example` 작성 (`OLLAMA_HOST`, `DEFAULT_MODEL`)
-- [ ] `src/client.py` 구현: `OllamaClient` 클래스 (`chat`, `stream_chat`, `vision`)
-- [ ] `src/examples/chat.py` — 기본 대화 예제
-- [ ] `src/examples/vision.py` — 이미지 입력 예제
-- [ ] `src/examples/rag_mini.py` — 파일 기반 미니 RAG 예제
+- [x] `uv init`로 프로젝트 초기화, `pyproject.toml` 구성
+- [x] 의존성 추가: `ollama`, `python-dotenv`, `rich`
+- [x] `.env.example` 작성 (`OLLAMA_HOST`, `DEFAULT_MODEL`)
+- [x] `src/client.py` 구현: `OllamaClient` 클래스 (`chat`, `stream_chat`, `vision`)
+- [x] `src/examples/chat.py` — 기본 대화 예제
+- [x] `src/examples/vision.py` — 이미지 입력 예제
+- [x] `src/examples/rag_mini.py` — 파일 기반 미니 RAG 예제
+- [x] `llama3.2:3b`로 스모크 테스트 (클라이언트 라이브 응답 확인)
 
 ## Inputs / Outputs
 
@@ -59,8 +60,8 @@ class OllamaClient:
 
 ## Acceptance Criteria
 
-- [ ] `uv sync` 성공
-- [ ] `uv run python src/examples/chat.py`로 대화 가능
+- [x] `uv sync` 성공
+- [ ] `uv run python src/examples/chat.py`로 대화 가능 (Gemma 4 설치 후)
 - [ ] `uv run python src/examples/vision.py <이미지경로>`로 캡션 생성
 - [ ] `uv run python src/examples/rag_mini.py`로 `sample.txt` 기반 답변 생성
 - [ ] `DEFAULT_MODEL=gemma4:26b uv run python src/examples/chat.py`로 모델 스위칭 확인
