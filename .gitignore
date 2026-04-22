@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.python-version
+
+# Environment
+.env
+.env.local
+*.local
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Build / logs
+*.log
+dist/
+build/
+
+# Data / models (모델은 Ollama가 별도 관리)
+data/
+models/
+
+# uv
+uv.lock
+
+# Claude Code / OMC 로컬 상태
+.omc/
+.claude/settings.local.json
