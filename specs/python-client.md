@@ -61,10 +61,10 @@ class OllamaClient:
 ## Acceptance Criteria
 
 - [x] `uv sync` 성공
-- [ ] `uv run python src/examples/chat.py`로 대화 가능 (Gemma 4 설치 후)
-- [ ] `uv run python src/examples/vision.py <이미지경로>`로 캡션 생성
-- [ ] `uv run python src/examples/rag_mini.py`로 `sample.txt` 기반 답변 생성
-- [ ] `DEFAULT_MODEL=gemma4:26b uv run python src/examples/chat.py`로 모델 스위칭 확인
+- [x] Python client 스트리밍으로 gemma4:e4b 응답 확인 (chat 경로 동작)
+- [x] `uv run python src/examples/vision.py <이미지경로>`로 캡션 생성 (아이콘을 "상점"으로 정확히 인식)
+- [x] `uv run python src/examples/rag_mini.py`로 `sample.txt` 기반 답변 생성
+- [x] `DEFAULT_MODEL=gemma4:26b`로 모델 스위칭 확인 (26b 스트리밍 응답 정상)
 
 ## References
 

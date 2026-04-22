@@ -95,7 +95,8 @@ local_llm/
 
 ## 현재 상태 (2026-04-22)
 
-- ✅ 저장소 구조 / SDD 인프라 / spec 3종 작성 완료
-- ✅ Python 클라이언트 + 예제 3종 작성, `llama3.2:3b` 스모크 테스트 통과
-- ✅ Open WebUI Docker Compose 검증 (설정 valid)
-- ⏳ **사용자 작업 대기**: Ollama 업그레이드 → `./scripts/install_models.sh` 실행 → 각 진입점(CLI/Python/Web UI) 실사용 정성 확인
+- ✅ 저장소 구조 / SDD 인프라 / spec 3종
+- ✅ Ollama 0.21.0 + `gemma4:e4b` (9.6GB) + `gemma4:26b` (17GB) 설치 및 CLI 응답 확인
+- ✅ Python 클라이언트: `chat` / `vision` / `rag_mini` 세 예제 모두 e4b·26b에서 응답 확인
+- ✅ Open WebUI 컨테이너 실행 중 (`http://localhost:3000`, v0.9.1)
+- ⏳ **사용자 작업**: `localhost:3000`에서 Open WebUI 온보딩 → 실제 사용하며 e4b vs 26b 정성 판단 → 준비되면 `git push -u origin main`

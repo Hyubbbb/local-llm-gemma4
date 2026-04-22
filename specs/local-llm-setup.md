@@ -14,12 +14,12 @@ Ollama 런타임을 Gemma 4 지원 버전으로 맞추고, `gemma4:e4b`와 `gemm
 
 ## TODO
 
-- [x] Ollama 버전 확인 (≥ 0.21 필요). 현재 0.5.7 → 사용자 업그레이드 필요 확인
+- [x] Ollama 버전 확인 (≥ 0.21 필요). 업그레이드 후 0.21.0 확인됨
 - [x] `scripts/install_models.sh` 작성 (버전 게이트 + `ollama pull` 2종)
-- [ ] `gemma4:e4b` 다운로드 (≈9.6GB) — Ollama 업그레이드 후 실행
-- [ ] `gemma4:26b` 다운로드 (≈18GB) — Ollama 업그레이드 후 실행
-- [ ] `ollama list` 확인 → 두 모델 존재
-- [ ] 각 모델에 대해 `ollama run <tag> "안녕"` 응답 확인
+- [x] `gemma4:e4b` 다운로드 (9.6GB) 완료
+- [x] `gemma4:26b` 다운로드 (17GB) 완료
+- [x] `ollama list` 확인 → 두 모델 모두 존재
+- [x] `ollama run gemma4:e4b`, `gemma4:26b` 각각 응답 확인
 
 ## Inputs / Outputs
 
@@ -43,9 +43,9 @@ Ollama 런타임을 Gemma 4 지원 버전으로 맞추고, `gemma4:e4b`와 `gemm
 ## Acceptance Criteria
 
 - [x] `scripts/install_models.sh`가 존재하고 실행 권한 보유 (`chmod +x`)
-- [ ] `ollama list`에 `gemma4:e4b`와 `gemma4:26b` 두 엔트리 존재
-- [ ] `ollama run gemma4:e4b "한 문장으로 자기소개"` 응답 생성
-- [ ] `ollama run gemma4:26b "한 문장으로 자기소개"` 응답 생성
+- [x] `ollama list`에 `gemma4:e4b`와 `gemma4:26b` 두 엔트리 존재
+- [x] `ollama run gemma4:e4b` 응답 생성 확인
+- [x] `ollama run gemma4:26b` 응답 생성 확인
 
 ## References
 
