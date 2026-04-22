@@ -1,6 +1,6 @@
 # local-llm-gemma4
 
-Gemma 4 로컬 LLM 파일럿 — Ollama 기반. F&F 내부 데이터/워크플로우에 오프라인 LLM을 적용 가능한지 직접 써보며 정성 판단하는 것이 목표.
+Gemma 4 로컬 LLM 테스트 (Ollama 기반)
 
 ## 구성
 
@@ -8,20 +8,8 @@ Gemma 4 로컬 LLM 파일럿 — Ollama 기반. F&F 내부 데이터/워크플�
 |------|-----|
 | 모델 | `gemma4:e4b` (9.6GB), `gemma4:26b` (18GB) |
 | 런타임 | Ollama ≥ 0.21 (현재 0.5.7은 미지원) |
-| 진입점 | CLI (`ollama run`), Python (`src/examples/`), Web UI (Open WebUI via Docker) |
+| 진입점 | CLI (`ollama run`), Python (`src/examples/`), Open WebUI via Docker |
 | 환경 | macOS Apple Silicon, Python 3.12+ (uv), Docker |
-
-## 선행 작업 (1회)
-
-1. **Ollama 업그레이드**: Gemma 4는 Ollama 0.21 이상 필요. `https://ollama.com/download`에서 최신 Ollama.app 받아 덮어쓰기.
-   ```bash
-   ollama --version   # 0.21 이상이어야 함
-   ```
-2. **Docker Desktop 실행** (Web UI 사용 시만).
-3. **의존성 설치**:
-   ```bash
-   uv sync
-   ```
 
 ## 사용법
 
@@ -85,7 +73,7 @@ local_llm/
 - [`specs/python-client.md`](specs/python-client.md) — Python 클라이언트 및 예제
 - [`specs/web-ui.md`](specs/web-ui.md) — Open WebUI 연동
 
-구현 변경 시 spec의 TODO / Acceptance Criteria 체크박스를 함께 갱신한다.
+구현 변경 시 spec의 TODO / Acceptance Criteria 체크박스를 함께 갱신
 
 ## 설계 원칙
 
